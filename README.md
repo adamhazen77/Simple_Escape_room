@@ -45,7 +45,7 @@ High-level architectural visualization created using AND and NOT logic gates to 
 ### Phase 2: Discrete IC Hardware Implementation (Tinkercad)
 Real-world hardware implementation built on a breadboard using standard 74xx series logic ICs powered by a DC power supply.
 
-![Tinkercad IC Circuit](Escape_room_TinkerCAD.txt)
+![Tinkercad IC Circuit](Escape_Room_TinkerCAD.txt)
 
 #### Hardware Components (Tinkercad):
 * **74HC04:** Hex Inverter (NOT Gates)
