@@ -45,7 +45,7 @@ High-level architectural visualization created using AND and NOT logic gates to 
 ### Phase 2: Discrete IC Hardware Implementation (Tinkercad)
 Real-world hardware implementation built on a breadboard using standard 74xx series logic ICs powered by a DC power supply.
 
-![Tinkercad IC Circuit](Escape_Room_TinkerCAD.txt)
+![Tinkercad IC Circuit](Escape_room_TinkerCAD.txt)
 
 #### Hardware Components (Tinkercad):
 * **74HC04:** Hex Inverter (NOT Gates)
@@ -59,7 +59,7 @@ Real-world hardware implementation built on a breadboard using standard 74xx ser
 ### Phase 3: Smart Embedded System (Wokwi & ESP32)
 Microcontroller-based implementation featuring real-time visual display and audio alerts.
 
-![Wokwi ESP32 Circuit](Escape_Room_Wokwi.txt)
+![Wokwi ESP32 Circuit](Escape_room_Wokwi.txt)
 
 #### System Components & Features (Wokwi):
 * **ESP32 Microcontroller Dev Board**
